@@ -87,9 +87,9 @@ Flutter 重写，单进程、无账号、无遥测，数据只保存在本机。
 
 ## 下载
 
-通过本页面 [Releases](https://github.com/yagami-hue/MisaTV/releases/latest) 选项卡下载：
+通过本页面 [Releases](https://github.com/sanjiej/MisaTV/releases) 选项卡下载：
 
-<a href="https://github.com/yagami-hue/MisaTV/releases">
+<a href="https://github.com/sanjiej/MisaTV/releases">
   <img src="https://img.shields.io/badge/Download-Latest_Release-2E9629?style=for-the-badge&logo=github" alt="Get it on Github" height="40"/>
 </a>
 
