@@ -87,11 +87,7 @@ Flutter 重写，单进程、无账号、无遥测，数据只保存在本机。
 
 ## 下载
 
-通过本页面 [Releases](https://github.com/sanjiej/MisaTV/releases) 选项卡下载：
-
-<a href="https://github.com/sanjiej/MisaTV/releases">
-  <img src="https://img.shields.io/badge/Download-Latest_Release-2E9629?style=for-the-badge&logo=github" alt="Get it on Github" height="40"/>
-</a>
+目前暂无正式 Release 版本。请克隆本仓库，按下方「开发」一节的命令自行编译（Windows 使用 `flutter build windows`）；正式 Release 发布后会同步更新本节。
 
 ### Windows
 
@@ -229,7 +225,7 @@ test/         纯逻辑单测（配置解析、影片解析、中继、去广告
 
 感谢豆瓣（元数据与封面）、[SubtitleCat](https://www.subtitlecat.com/) 与 assrt（字幕）、[Hitokoto](https://hitokoto.cn/)（影视台词）等公开服务。
 
-特别感谢 DeepSeek、GLM、GPT、Claude 等 —— 纯 Vibe coding 项目：作者 0 代码基础，包括开源与发布流程均由 AI 协助完成。
+特别感谢 DeepSeek、GLM、GPT、Claude 等 —— 本项目在 AI 协助下开发与维护，开源与发布流程亦由 AI 协助完成。
 
 ## 免责声明（请务必阅读）
 
