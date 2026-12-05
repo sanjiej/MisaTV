@@ -87,7 +87,7 @@ Flutter 重写，单进程、无账号、无遥测，数据只保存在本机。
 
 ## 下载
 
-目前暂无正式 Release 版本。请克隆本仓库，按下方「开发」一节的命令自行编译（Windows 使用 `flutter build windows`）；正式 Release 发布后会同步更新本节。
+通过本页面 [Releases](https://github.com/sanjiej/MisaTV/releases) 选项卡下载最新版本：
 
 ### Windows
 
